@@ -28,7 +28,7 @@ local RAID_CYCLE_GROUP_BY_KEY = {
 	emeraldsanctum = "d7",
 	aq40 = "d7",
 	naxxramas = "d7",
-	towerofkarazhan = "d7",
+	towerofkarazhan = "d7_towerofkarazhan",
 	timbermawhold = "d7_timbermaw",
 }
 
@@ -37,6 +37,7 @@ local RAID_CYCLE_CONFIG_BY_GROUP_KEY = {
 	d5_lowerkarazhanhalls = { cycleSec = CYCLE_SECONDS.d5, offsetSec = 0 },
 	d5_onyxia = { cycleSec = CYCLE_SECONDS.d5, offsetSec = 0 },
 	d7 = { cycleSec = CYCLE_SECONDS.d7, offsetSec = 0 },
+	d7_towerofkarazhan = { cycleSec = CYCLE_SECONDS.d7, offsetSec = 0 },
 	d7_timbermaw = { cycleSec = CYCLE_SECONDS.d7, offsetSec = 0 },
 }
 
